@@ -1,0 +1,2 @@
+# Mathbot
+A math Ai 
